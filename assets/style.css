@@ -127,9 +127,18 @@
       h1 {
         font-size: 2em;
       }
+      table {
+        display: block;
+        overflow-x: auto;
+        max-width: 100%;
+      }
+      th, td {
+        padding: 8px;
+      }
       .print-btn {
-        bottom: 20px;
-        right: 20px;
+        position: static;
+        display: block;
+        margin: 20px auto;
         padding: 12px 20px;
         font-size: 0.9em;
       }
